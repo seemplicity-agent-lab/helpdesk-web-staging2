@@ -1,0 +1,10 @@
+<!doctype html>
+<html>
+  <head><title>Ticket #<%= ticket.id %></title></head>
+  <body>
+    <h1><%= ticket.title %></h1>
+    <p class="status">Status: <%= ticket.status %></p>
+    <p class="requester">From: <%= ticket.requester %></p>
+    <div class="description"><%- ticket.description %></div>
+  </body>
+</html>
